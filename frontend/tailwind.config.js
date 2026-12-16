@@ -1,6 +1,6 @@
-// Full-Stack Chat App @jdomingu19
-// Web Development Bootcamp @burakorkmez
-// Frontend -> tailwind.config.js
+// Full-Stack Chat App ~ @jdomingu19
+// Web Development Bootcamp ~ @burakorkmez
+// Frontend ~ tailwind.config.js
 
 // ?
 import daisyui from "daisyui";

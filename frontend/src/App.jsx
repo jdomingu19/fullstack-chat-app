@@ -1,6 +1,6 @@
-// Full-Stack Chat App @jdomingu19
-// Web Development Bootcamp @burakorkmez
-// Frontend -> App.jsx
+// Full-Stack Chat App ~ @jdomingu19
+// Web Development Bootcamp ~ @burakorkmez
+// Frontend ~ App.jsx
 
 // ?
 import { Routes, Route, Navigate } from "react-router-dom";
@@ -35,7 +35,7 @@ const App = () => {
     checkAuth();
   }, [checkAuth]);
 
-  console.log({ authUser });
+  // console.log({ authUser });
 
   if (isCheckingAuth && !authUser)
     return (

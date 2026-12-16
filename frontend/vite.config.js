@@ -1,6 +1,6 @@
-// Full-Stack Chat App @jdomingu19
-// Web Development Bootcamp @burakorkmez
-// Frontend -> vite.config.js
+// Full-Stack Chat App ~ @jdomingu19
+// Web Development Bootcamp ~ @burakorkmez
+// Frontend ~ vite.config.js
 
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";

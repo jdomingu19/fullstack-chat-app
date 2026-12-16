@@ -1,6 +1,6 @@
-// Full-Stack Chat App @jdomingu19
-// Web Development Bootcamp @burakorkmez
-// Backend -> user.model.js
+// Full-Stack Chat App ~ @jdomingu19
+// Web Development Bootcamp ~ @burakorkmez
+// Backend ~ user.model.js
 
 // ?
 import mongoose from "mongoose";

@@ -1,6 +1,6 @@
-// Full-Stack Chat App @jdomingu19
-// Web Development Bootcamp @burakorkmez
-// Backend -> utils.js
+// Full-Stack Chat App ~ @jdomingu19
+// Web Development Bootcamp ~ @burakorkmez
+// Backend ~ utils.js
 
 // ?
 import jwt from "jsonwebtoken";

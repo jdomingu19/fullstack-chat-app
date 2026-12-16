@@ -1,6 +1,6 @@
-// Full-Stack Chat App @jdomingu19
-// Web Development Bootcamp @burakorkmez
-// Frontend -> SignUpPage.jsx
+// Full-Stack Chat App ~ @jdomingu19
+// Web Development Bootcamp ~ @burakorkmez
+// Frontend ~ SignUpPage.jsx
 
 // ?
 import { useState } from "react";

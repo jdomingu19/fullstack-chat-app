@@ -1,6 +1,6 @@
-// Full-Stack Chat App @jdomingu19
-// Web Development Bootcamp @burakorkmez
-// Backend -> auth.controller.js
+// Full-Stack Chat App ~ @jdomingu19
+// Web Development Bootcamp ~ @burakorkmez
+// Backend ~ auth.controller.js
 
 // ?
 import { generateToken } from "../lib/utils.js";

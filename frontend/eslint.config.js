@@ -1,6 +1,6 @@
-// Full-Stack Chat App @jdomingu19
-// Web Development Bootcamp @burakorkmez
-// Frontend -> eslint.config.js
+// Full-Stack Chat App ~ @jdomingu19
+// Web Development Bootcamp ~ @burakorkmez
+// Frontend ~ eslint.config.js
 
 import js from "@eslint/js";
 import globals from "globals";

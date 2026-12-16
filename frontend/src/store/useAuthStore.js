@@ -1,6 +1,6 @@
-// Full-Stack Chat App @jdomingu19
-// Web Development Bootcamp @burakorkmez
-// Frontend -> useAuthStore.js
+// Full-Stack Chat App ~ @jdomingu19
+// Web Development Bootcamp ~ @burakorkmez
+// Frontend ~ useAuthStore.js
 
 // ?
 import { create } from "zustand";
@@ -16,6 +16,7 @@ export const useAuthStore = create((set) => ({
   isUpdatingProfile: false,
 
   isCheckingAuth: true,
+  onlineUsers: [],
 
   checkAuth: async () => {
     try {

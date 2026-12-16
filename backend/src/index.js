@@ -1,6 +1,6 @@
-// Full-Stack Chat App @jdomingu19
-// Web Development Bootcamp @burakorkmez
-// Backend -> index.js
+// Full-Stack Chat App ~ @jdomingu19
+// Web Development Bootcamp ~ @burakorkmez
+// Backend ~ index.js
 
 // ?
 import express from "express";
@@ -50,7 +50,7 @@ app.use(
 app.use("/api/auth", authRoutes);
 
 // ?
-app.use("/api/message", messageRoutes);
+app.use("/api/messages", messageRoutes);
 
 // ?
 app.listen(PORT, () => {

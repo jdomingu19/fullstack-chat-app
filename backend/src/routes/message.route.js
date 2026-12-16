@@ -1,6 +1,6 @@
-// Full-Stack Chat App @jdomingu19
-// Web Development Bootcamp @burakorkmez
-// Backend -> message.route.js
+// Full-Stack Chat App ~ @jdomingu19
+// Web Development Bootcamp ~ @burakorkmez
+// Backend ~ message.route.js
 
 // ?
 import express from "express";
@@ -19,10 +19,10 @@ import {
 const router = express.Router();
 
 // ?
-router.put("/users", protectRoute, getUsersForSidebar);
+router.get("/users", protectRoute, getUsersForSidebar);
 
 // ?
-router.put("/:id", protectRoute, getMessages);
+router.get("/:id", protectRoute, getMessages);
 
 // ?
 router.put("/send/:id", protectRoute, sendMessage);
