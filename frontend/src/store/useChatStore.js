@@ -4,15 +4,11 @@
 
 // ?
 import { create } from "zustand";
-
-// ?
 import toast from "react-hot-toast";
+import { axiosInstance } from "../lib/axios.js";
 
 // ?
-import { axiosInstance } from "../lib/axios";
-
-// ?
-export const useChatStore = create((set) => ({
+export const useChatStore = create((set, get) => ({
   messages: [],
   users: [],
   selectedUser: null,
@@ -25,7 +21,7 @@ export const useChatStore = create((set) => ({
       const res = await axiosInstance.get("/messages/users");
       set({ users: res.data });
     } catch (error) {
-      toast.error(error.response.data.messages);
+      toast.error(error.response.data.message);
     } finally {
       set({ isUsersLoading: false });
     }
@@ -37,9 +33,22 @@ export const useChatStore = create((set) => ({
       const res = await axiosInstance.get(`/messages/${userID}`);
       set({ messages: res.data });
     } catch (error) {
-      toast.error(error.response.data.messages);
+      toast.error(error.response.data.message);
     } finally {
       set({ isMessagesLoading: false });
+    }
+  },
+
+  sendMessage: async (messageData) => {
+    const { selectedUser, messages } = get();
+    try {
+      const res = await axiosInstance.post(
+        `/messages/send/${selectedUser._id}`,
+        messageData,
+      );
+      set({ messages: [...messages, res.data] });
+    } catch (error) {
+      toast.error(error.response.data.message);
     }
   },
 
