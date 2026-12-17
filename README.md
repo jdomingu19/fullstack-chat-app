@@ -91,4 +91,8 @@ npm i zustand
 npm i lucide-react
 ```
 
+```bash
+npm i socket.io-client
+```
+
 > Built with ♥ by Jesús Domínguez [@jdomingu19](https://github.com/jdomingu19/)

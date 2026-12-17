@@ -10,6 +10,7 @@ import Message from "../models/message.model.js";
 
 // ?
 import cloudinary from "../lib/cloudinary.js";
+import { getReceiverSocketID } from "../lib/socket.js";
 
 // ?
 export const getUsersForSidebar = async (req, res) => {
@@ -70,7 +71,11 @@ export const sendMessage = async (req, res) => {
 
     await newMessage.save();
 
-    // todo: realtime functionality goes here => socket.io
+    // Realtime chatting functionality with socket.io
+    const receiverSocketID = getReceiverSocketID(receiverID);
+    if (receiverSocketID) {
+      io.to(receiverSocketID).emit("newMessage", newMessage);
+    }
 
     res.status(201).json(newMessage);
   } catch (error) {
