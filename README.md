@@ -2,6 +2,16 @@
 
 ...
 
+## Root
+
+```bash
+npm init -y
+```
+
+```bash
+npm run build
+```
+
 ## Backend
 
 ```bash
