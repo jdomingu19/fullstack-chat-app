@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ MessageSkeleton.jsx
 
-// ?
+// Message loading skeleton
 const MessageSkeleton = () => {
   //  Create six skeleton messages items
   const skeletonMessages = Array(6).fill(null);
@@ -33,5 +33,5 @@ const MessageSkeleton = () => {
   );
 };
 
-// ?
+// Export message skeleton
 export default MessageSkeleton;

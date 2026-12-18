@@ -2,13 +2,13 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ MessageInput.jsx
 
-// ?
+// Module dependencies
 import { useRef, useState } from "react";
 import { useChatStore } from "../store/useChatStore.js";
 import { ImageIcon, SendIcon, XIcon } from "lucide-react";
 import toast from "react-hot-toast";
 
-// ?
+// Message input component
 const MessageInput = () => {
   const [text, setText] = useState("");
   const [imagePreview, setImagePreview] = useState(null);
@@ -112,5 +112,5 @@ const MessageInput = () => {
   );
 };
 
-// ?
+// Export message input
 export default MessageInput;

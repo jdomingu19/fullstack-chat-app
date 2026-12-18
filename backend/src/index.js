@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ index.js
 
-// ?
+// Module dependencies
 import express from "express";
 import dotenv from "dotenv";
 import authRoutes from "./routes/auth.route.js";
@@ -13,16 +13,16 @@ import cookieParser from "cookie-parser";
 import { app, server } from "./lib/socket.js";
 import path from "path";
 
-// ?
+// Load environment configuration
 dotenv.config();
 
-// ?
+// Server port configuration
 const PORT = process.env.PORT;
 
-// ?
+// Resolve application root
 const __dirname = path.resolve();
 
-// ?
+// Configure request middleware
 app.use(express.json());
 
 app.use(cookieParser());
@@ -34,7 +34,7 @@ app.use(
   }),
 );
 
-// ?
+// Mount authentication routes
 app.use("/api/auth", authRoutes);
 
 app.use("/api/messages", messageRoutes);
@@ -47,7 +47,7 @@ if (process.env.NODE_ENV === "production") {
   });
 }
 
-// ?
+// Start application server
 server.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}/`);
   connectDatabase();

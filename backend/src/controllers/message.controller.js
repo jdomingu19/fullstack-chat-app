@@ -2,13 +2,13 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ message.controller.js
 
-// ?
+// Module dependencies
 import User from "../models/user.model.js";
 import Message from "../models/message.model.js";
 import cloudinary from "../lib/cloudinary.js";
 import { getReceiverSocketID, io } from "../lib/socket.js";
 
-// ?
+// Sidebar user handler
 export const getUsersForSidebar = async (req, res) => {
   try {
     const loggedInUserID = req.user._id;
@@ -23,7 +23,7 @@ export const getUsersForSidebar = async (req, res) => {
   }
 };
 
-// ?
+// Conversation history handler
 export const getMessages = async (req, res) => {
   try {
     const { id: userToChatID } = req.params;
@@ -43,7 +43,7 @@ export const getMessages = async (req, res) => {
   }
 };
 
-// ?
+// Message delivery handler
 export const sendMessage = async (req, res) => {
   try {
     const { text, image } = req.body;

@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ postcss.config.js
 
-// ?
+// Export PostCSS configuration
 export default {
   plugins: {
     tailwindcss: {},

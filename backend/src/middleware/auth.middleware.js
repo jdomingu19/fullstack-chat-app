@@ -2,11 +2,11 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ auth.route.js
 
-// ?
+// Module dependencies
 import jwt from "jsonwebtoken";
 import User from "../models/user.model.js";
 
-// ?
+// Route authorisation middleware
 export const protectRoute = async (req, res, next) => {
   try {
     const token = req.cookies.jwt;

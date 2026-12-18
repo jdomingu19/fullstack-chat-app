@@ -2,10 +2,10 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ utils.js
 
-// ?
+// Module dependencies
 import jwt from "jsonwebtoken";
 
-// ?
+// Authentication token utility
 export const generateToken = (userID, res) => {
   const token = jwt.sign({ userID }, process.env.JWT_SECRET, {
     expiresIn: "7d",

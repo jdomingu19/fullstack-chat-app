@@ -2,14 +2,14 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ Sidebar.jsx
 
-// ?
+// Module dependencies
 import { useEffect, useState } from "react";
 import { UsersIcon } from "lucide-react";
 import { useChatStore } from "../store/useChatStore.js";
 import { useAuthStore } from "../store/useAuthStore.js";
 import SidebarSkeleton from "./skeletons/SidebarSkeleton.jsx";
 
-// ?
+// Sidebar component
 const Sidebar = () => {
   const { getUsers, users, selectedUser, setSelectedUser, isUsersLoading } =
     useChatStore();
@@ -90,5 +90,5 @@ const Sidebar = () => {
   );
 };
 
-// ?
+// Export sidebar
 export default Sidebar;

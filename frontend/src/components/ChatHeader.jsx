@@ -2,12 +2,12 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ ChatHeader.jsx
 
-// ?
+// Module dependencies
 import { useChatStore } from "../store/useChatStore.js";
 import { useAuthStore } from "../store/useAuthStore.js";
 import { XIcon } from "lucide-react";
 
-// ?
+// Chat header component
 const ChatHeader = () => {
   const { selectedUser, setSelectedUser } = useChatStore();
   const { onlineUsers } = useAuthStore();
@@ -44,5 +44,5 @@ const ChatHeader = () => {
   );
 };
 
-// ?
+// Export chat header
 export default ChatHeader;

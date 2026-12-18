@@ -2,10 +2,10 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ message.model.js
 
-// ?
+// Module dependencies
 import mongoose from "mongoose";
 
-// ?
+// Define message schema
 const messageSchema = new mongoose.Schema(
   {
     senderID: {
@@ -28,8 +28,8 @@ const messageSchema = new mongoose.Schema(
   { timestamps: true },
 );
 
-// ?
+// Create Message model
 const Message = mongoose.model("Message", messageSchema);
 
-// ?
+// Export Message
 export default Message;

@@ -2,10 +2,10 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ NoChatSelected.jsx
 
-// ?
+// Module dependencies
 import { MessageSquareIcon } from "lucide-react";
 
-// ?
+// Empty chat state component
 const NoChatSelected = () => {
   return (
     <div className="w-full flex flex-1 flex-col items-center justify-center p-16 bg-base-100/50">
@@ -29,5 +29,5 @@ const NoChatSelected = () => {
   );
 };
 
-// ?
+// Export empty chat state
 export default NoChatSelected;

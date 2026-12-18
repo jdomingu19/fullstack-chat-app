@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ tailwind.config.js
 
-// ?
+// Module dependencies
 import daisyui from "daisyui";
 
 /** @type {import('tailwindcss').Config} */

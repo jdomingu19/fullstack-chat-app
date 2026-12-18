@@ -2,13 +2,13 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ useChatStore.js
 
-// ?
+// Module dependencies
 import { create } from "zustand";
 import toast from "react-hot-toast";
 import { axiosInstance } from "../lib/axios.js";
 import { useAuthStore } from "./useAuthStore.js";
 
-// ?
+// Chat state store
 export const useChatStore = create((set, get) => ({
   messages: [],
   users: [],

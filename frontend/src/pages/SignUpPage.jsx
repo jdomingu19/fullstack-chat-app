@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ SignUpPage.jsx
 
-// ?
+// Module dependencies
 import { useState } from "react";
 import {
   EyeIcon,
@@ -18,7 +18,7 @@ import { Link } from "react-router-dom";
 import { useAuthStore } from "../store/useAuthStore.js";
 import AuthImagePattern from "../components/AuthImagePattern.jsx";
 
-// ?
+// Sign-up page component
 const SignUpPage = () => {
   const [showPassword, setShowPassword] = useState(false);
   const [formData, setFormData] = useState({
@@ -159,7 +159,7 @@ const SignUpPage = () => {
             </button>
           </form>
 
-          {/* ? */}
+          {/* Authentication form */}
           <div className="text-center">
             <p className="text-base-content/60">
               Already have an account?{" "}
@@ -180,5 +180,5 @@ const SignUpPage = () => {
   );
 };
 
-// ?
+// Export sign-up page
 export default SignUpPage;

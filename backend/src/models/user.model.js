@@ -2,10 +2,10 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ user.model.js
 
-// ?
+// Module dependencies
 import mongoose from "mongoose";
 
-// ?
+// Define user schema
 const userSchema = new mongoose.Schema(
   {
     email: {
@@ -30,8 +30,8 @@ const userSchema = new mongoose.Schema(
   { timestamps: true },
 );
 
-// ?
+// Create User model
 const User = mongoose.model("User", userSchema);
 
-// ?
+// Export User
 export default User;

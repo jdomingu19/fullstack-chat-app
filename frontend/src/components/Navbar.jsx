@@ -2,12 +2,12 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ Navbar.jsx
 
-// ?
+// Module dependencies
 import { useAuthStore } from "../store/useAuthStore.js";
 import { Link } from "react-router-dom";
 import { LogOutIcon, MessageSquare, Settings, UserIcon } from "lucide-react";
 
-// ?
+// Navigation bar component
 const Navbar = () => {
   const { logout, authUser } = useAuthStore();
 
@@ -15,7 +15,7 @@ const Navbar = () => {
     <header className="bg-base-100 border-b border-base-300 fixed w-full top-0 z-40 backdrop-blur-lg bg-base-100/80">
       <div className="container mx-auto px-4 h-16">
         <div className="flex items-center justify-between h-full">
-          {/* ? */}
+          {/* Primary navigation */}
           <div className="flex items-center gap-8">
             <Link
               to={"/"}
@@ -28,7 +28,7 @@ const Navbar = () => {
             </Link>
           </div>
 
-          {/* ? */}
+          {/* Account navigation */}
           <div className="flex items-center gap-2">
             <Link
               to={"/settings"}
@@ -58,5 +58,5 @@ const Navbar = () => {
   );
 };
 
-// ?
+// Export navigation bar
 export default Navbar;

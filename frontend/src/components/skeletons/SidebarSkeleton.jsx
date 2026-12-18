@@ -2,10 +2,10 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ SidebarSkeleton.jsx
 
-// ?
+// Module dependencies
 import { UsersIcon } from "lucide-react";
 
-// ?
+// Sidebar component skeleton
 const SidebarSkeleton = () => {
   //  Create eight skeleton items
   const skeletonContacts = Array(8).fill(null);
@@ -41,5 +41,5 @@ const SidebarSkeleton = () => {
   );
 };
 
-// ?
+// Export sidebarSkeleton
 export default SidebarSkeleton;

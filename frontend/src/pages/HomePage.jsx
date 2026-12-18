@@ -2,13 +2,13 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ HomePage.jsx
 
-// ?
+// Module dependencies
 import { useChatStore } from "../store/useChatStore.js";
 import Sidebar from "../components/Sidebar.jsx";
 import NoChatSelected from "../components/NoChatSelected.jsx";
 import ChatContainer from "../components/ChatContainer.jsx";
 
-// ?
+// Home page component
 const HomePage = () => {
   const { selectedUser } = useChatStore();
 
@@ -26,5 +26,5 @@ const HomePage = () => {
   );
 };
 
-// ?
+// Export home page
 export default HomePage;

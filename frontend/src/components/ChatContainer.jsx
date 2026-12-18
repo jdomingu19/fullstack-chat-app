@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ ChatContainer.jsx
 
-// ?
+// Module dependencies
 import { useEffect, useRef } from "react";
 import { useChatStore } from "../store/useChatStore.js";
 import ChatHeader from "./ChatHeader.jsx";
@@ -11,7 +11,7 @@ import MessageSkeleton from "./skeletons/MessageSkeleton.jsx";
 import { useAuthStore } from "../store/useAuthStore.js";
 import { formatMessageTime } from "../lib/utils.js";
 
-// ?
+// Chat container component
 const ChatContainer = () => {
   const {
     messages,
@@ -103,5 +103,5 @@ const ChatContainer = () => {
   );
 };
 
-// ?
+// Export chat container
 export default ChatContainer;

@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ LoginPage.jsx
 
-// ?
+// Module dependencies
 import { useState } from "react";
 import { useAuthStore } from "../store/useAuthStore.js";
 import { Link } from "react-router-dom";
@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 import AuthImagePattern from "../components/AuthImagePattern.jsx";
 
-// ?
+// Login page component
 const LoginPage = () => {
   const [showPassword, setShowPassword] = useState(false);
   const [formData, setFormData] = useState({
@@ -118,7 +118,7 @@ const LoginPage = () => {
             </button>
           </form>
 
-          {/* ? */}
+          {/* Authentication form */}
           <div className="text-center">
             <p className="text-base-content/60">
               Don&apos;t have an account?{" "}
@@ -139,5 +139,5 @@ const LoginPage = () => {
   );
 };
 
-// ?
+// Export login page
 export default LoginPage;

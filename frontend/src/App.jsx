@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ App.jsx
 
-// ?
+// Module dependencies
 import { Routes, Route, Navigate } from "react-router-dom";
 import { Loader } from "lucide-react";
 import { Toaster } from "react-hot-toast";
@@ -16,7 +16,7 @@ import { useAuthStore } from "./store/useAuthStore.js";
 import { useEffect } from "react";
 import { useThemeStore } from "./store/useThemeStore.js";
 
-// ?
+// Application root component
 const App = () => {
   const { authUser, checkAuth, isCheckingAuth } = useAuthStore();
   const { theme } = useThemeStore();
@@ -61,5 +61,5 @@ const App = () => {
   );
 };
 
-// ?
+// Export application component
 export default App;

@@ -2,13 +2,13 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ auth.controller.js
 
-// ?
+// Module dependencies
 import { generateToken } from "../lib/utils.js";
 import User from "../models/user.model.js";
 import cloudinary from "../lib/cloudinary.js";
 import bcrypt from "bcryptjs";
 
-// ?
+// Registration handler
 export const signup = async (req, res) => {
   const { fullName, email, password } = req.body;
   try {
@@ -57,7 +57,7 @@ export const signup = async (req, res) => {
   }
 };
 
-// ?
+// Login handler
 export const login = async (req, res) => {
   const { email, password } = req.body;
 
@@ -87,7 +87,7 @@ export const login = async (req, res) => {
   }
 };
 
-// ?
+// Logout handler
 export const logout = (_, res) => {
   try {
     res.cookie("jwt", "", { maxAge: 0 });
@@ -98,7 +98,7 @@ export const logout = (_, res) => {
   }
 };
 
-// ?
+// Profile update handler
 export const updateProfile = async (req, res) => {
   try {
     const { profilePic } = req.body;
@@ -125,7 +125,7 @@ export const updateProfile = async (req, res) => {
   }
 };
 
-// ?
+// Authentication check handler
 export const checkAuth = (req, res) => {
   try {
     res.status(200).json(req.user);

@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ utils.js
 
-// ?
+// Utility exports
 export function formatMessageTime(date) {
   return new Date(date).toLocaleTimeString("en-UK", {
     hour: "2-digit",

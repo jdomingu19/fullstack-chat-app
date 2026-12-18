@@ -2,17 +2,17 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ useAuthStore.js
 
-// ?
+// Module dependencies
 import { create } from "zustand";
 import { axiosInstance } from "../lib/axios";
 import toast from "react-hot-toast";
 import { io } from "socket.io-client";
 
-// ?
+// Configure API base URL
 const BASE_URL =
   import.meta.env.MODE === "development" ? "http://localhost:5001" : "/";
 
-// ?
+// Authentication state store
 export const useAuthStore = create((set, get) => ({
   authUser: null,
 

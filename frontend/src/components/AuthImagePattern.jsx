@@ -2,7 +2,7 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ AuthImagePattern.jsx
 
-// ?
+// Authentication image pattern
 const AuthImagePattern = ({ title, subtitle }) => {
   return (
     <div className="hidden lg:flex items-center justify-center bg-base-200 p-12">
@@ -22,5 +22,5 @@ const AuthImagePattern = ({ title, subtitle }) => {
   );
 };
 
-// ?
+// Export authentication image pattern
 export default AuthImagePattern;

@@ -2,10 +2,10 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ db.js
 
-// ?
+// Module dependencies
 import mongoose from "mongoose";
 
-// ?
+// Database connection utility
 export const connectDatabase = async () => {
   try {
     const conn = await mongoose.connect(process.env.MONGODB_URI);

@@ -2,10 +2,10 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ axios.js
 
-// ?
+// Module dependencies
 import axios from "axios";
 
-// ?
+// Configure API client
 export const axiosInstance = axios.create({
   baseURL:
     import.meta.env.MODE === "development"

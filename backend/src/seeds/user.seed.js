@@ -2,15 +2,15 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Backend ~ user.seed.js
 
-// ?
+// Module dependencies
 import { config } from "dotenv";
 import { connectDatabase } from "../lib/db.js";
 import User from "../models/user.model.js";
 
-// ?
+// Load environment configuration
 config();
 
-// ?
+// Seed user records
 const seedUsers = [
   // Female Users
   {
@@ -107,7 +107,7 @@ const seedUsers = [
   },
 ];
 
-// ?
+// Seed database records
 const seedDatabase = async () => {
   try {
     await connectDatabase();
