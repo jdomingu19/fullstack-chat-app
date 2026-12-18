@@ -1,116 +1,82 @@
-# Full-Stack Chat App
+# MERN Chat App 💬
 
-...
+A modern **full-stack real-time chat application** built with the MERN stack and Socket.io, featuring secure authentication, live messaging, and a clean, responsive interface.
 
-## Root
+<!-- Replace with your screenshot -->
+<img width="1281" height="644" alt="screenshot" src="PASTE_YOUR_SCREENSHOT_URL_HERE" />
+
+## Tech Stack ⚙️
+
+![Static Badge](https://img.shields.io/badge/react-18+-1C2024?style=for-the-badge&logo=react&logoColor=white&labelColor=101010)
+![Static Badge](https://img.shields.io/badge/react_router-6+-1C2024?style=for-the-badge&logo=reactrouter&logoColor=white&labelColor=101010)
+![Static Badge](https://img.shields.io/badge/tailwind_css-3+-1C2024?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=101010)
+![Static Badge](https://img.shields.io/badge/daisyui-4+-1C2024?style=for-the-badge&logo=daisyui&logoColor=white&labelColor=101010)
+![Static Badge](https://img.shields.io/badge/zustand-4+-1C2024?style=for-the-badge&labelColor=101010)
+![Static Badge](https://img.shields.io/badge/vite-5+-1C2024?style=for-the-badge&logo=vite&logoColor=white&labelColor=101010)
+![Static Badge](https://img.shields.io/badge/node.js-20+-1C2024?style=for-the-badge&logo=node.js&logoColor=white&labelColor=101010)
+![Static Badge](https://img.shields.io/badge/express.js-4+-1C2024?style=for-the-badge&logo=express&logoColor=white&labelColor=101010)
+![Static Badge](https://img.shields.io/badge/mongodb-1C2024?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=101010)
+![Static Badge](https://img.shields.io/badge/socket.io-4+-1C2024?style=for-the-badge&logo=socketdotio&logoColor=white&labelColor=101010)
+![Static Badge](https://img.shields.io/badge/jwt-auth-1C2024?style=for-the-badge&logo=jsonwebtokens&logoColor=white&labelColor=101010)
+![Static Badge](https://img.shields.io/badge/cloudinary-1C2024?style=for-the-badge&logo=cloudinary&logoColor=white&labelColor=101010)
+
+## Features 🎯
+
+- 🔐 **Secure authentication** with JWT.
+- ⚡ **Real-time messaging** powered by Socket.io.
+- 🟢 **Online user status** updated live.
+- 🖼️ **Image sharing** and profile pictures via Cloudinary.
+- 🧠 **Global state management** with Zustand.
+- 🎨 **Responsive UI** with Tailwind CSS and DaisyUI.
+- 🛡️ **Robust error handling** on both client and server.
+
+## Getting Started 🚀
+
+Clone the repository:
 
 ```bash
-npm init -y
+git clone https://github.com/jdomingu19/fullstack-chat-app.git
+cd fullstack-chat-app
 ```
+
+Install dependencies:
+
+```bash
+npm install
+npm install --prefix frontend
+```
+
+Create a `.env` file in the project root:
+
+```env
+PORT=5001
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_api_secret
+
+NODE_ENV=development
+```
+
+Run in development mode:
+
+```bash
+npm run dev
+```
+
+## Production Build 📦
 
 ```bash
 npm run build
+npm start
 ```
 
-```bash
-openssl rand -base64 32
-```
+The React app is served directly by the Express server from a single URL.
 
-## Backend
+## License ⚖️
 
-```bash
-cd backend/
-```
-
-```bash
-npm init -y
-```
-
-```bash
-npm i express
-```
-
-```bash
-npm i mongoose
-```
-
-```bash
-npm i dotenv
-```
-
-```bash
-npm i jsonwebtoken
-```
-
-```bash
-npm i bcryptjs
-```
-
-```bash
-npm i cookie-parser
-```
-
-```bash
-npm i cloudinary
-```
-
-```bash
-npm i socket.io
-```
-
-```bash
-npm i nodemon -D
-```
-
-```bash
-npm i cors
-```
-
-```bash
-node src/seeds/user.seed.js
-```
-
-## Frontend
-
-```bash
-cd frontend/
-```
-
-```bash
-npm create vite@latest .
-```
-
-```bash
-npm i react-router-dom
-```
-
-```bash
-npm i react-hot-toast
-```
-
-```bash
-npm install -D tailwindcss@3 postcss autoprefixer
-npx tailwindcss init -p
-```
-
-```bash
-npm i -D daisyui@v4
-```
-
-```bash
-npm i axios
-```
-
-```bash
-npm i zustand
-```
-
-```bash
-npm i lucide-react
-```
-
-```bash
-npm i socket.io-client
-```
+Distributed under the MIT License.
 
 > Built with ♥ by Jesús Domínguez [@jdomingu19](https://github.com/jdomingu19/)
