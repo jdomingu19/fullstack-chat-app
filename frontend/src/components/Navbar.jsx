@@ -4,11 +4,7 @@
 
 // ?
 import { useAuthStore } from "../store/useAuthStore.js";
-
-// ?
 import { Link } from "react-router-dom";
-
-// ?
 import { LogOutIcon, MessageSquare, Settings, UserIcon } from "lucide-react";
 
 // ?

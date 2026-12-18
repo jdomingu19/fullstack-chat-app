@@ -4,8 +4,6 @@
 
 // ?
 import { useState } from "react";
-
-// ?
 import {
   EyeIcon,
   EyeOffIcon,
@@ -15,17 +13,9 @@ import {
   MessageSquare,
   User,
 } from "lucide-react";
-
-// ?
 import toast from "react-hot-toast";
-
-// ?
 import { Link } from "react-router-dom";
-
-// ?
 import { useAuthStore } from "../store/useAuthStore.js";
-
-// ?
 import AuthImagePattern from "../components/AuthImagePattern.jsx";
 
 // ?

@@ -4,11 +4,7 @@
 
 // ?
 import { SendIcon } from "lucide-react";
-
-// ?
 import { THEMES } from "../constants";
-
-// ?
 import { useThemeStore } from "../store/useThemeStore.js";
 
 // ?
@@ -21,6 +17,7 @@ const PREVIEW_MESSAGES = [
   },
 ];
 
+// ?
 const SettingsPage = () => {
   const { theme, setTheme } = useThemeStore();
 
