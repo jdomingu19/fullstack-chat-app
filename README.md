@@ -2,15 +2,11 @@
 
 A modern **full-stack real-time chat application** built with the MERN stack and Socket.io, featuring secure authentication, live messaging, and a clean, responsive interface.
 
+<img width="1279" alt="screenshot_02" src="https://github.com/user-attachments/assets/a77f65ad-fb0d-4f9c-bf22-f7d574a35053" /> <br/>
+
+<img width="1279" alt="screenshot_03" src="https://github.com/user-attachments/assets/e7e640bc-dfe8-499f-bea9-fec2ac5c9ee4" /> <br/>
+
 <img width="1279" alt="screenshot_01" src="https://github.com/user-attachments/assets/67f0260d-b4f4-4afd-8b05-a5ba295c7f5a" />
-
-<br/>
-
-<img width="1279" alt="screenshot_02" src="https://github.com/user-attachments/assets/a77f65ad-fb0d-4f9c-bf22-f7d574a35053" />
-
-<br/>
-
-<img width="1279" alt="screenshot_03" src="https://github.com/user-attachments/assets/e7e640bc-dfe8-499f-bea9-fec2ac5c9ee4" />
 
 ## Tech Stack ⚙️
 
