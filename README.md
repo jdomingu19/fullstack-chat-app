@@ -12,6 +12,10 @@ npm init -y
 npm run build
 ```
 
+```bash
+openssl rand -base64 32
+```
+
 ## Backend
 
 ```bash
