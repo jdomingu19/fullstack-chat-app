@@ -59,14 +59,21 @@ export const useChatStore = create((set, get) => ({
 
     const socket = useAuthStore.getState().socket;
 
-    // todo: optimize this functionality
     socket.on("newMessage", (newMessage) => {
+      const isMessageSentFromSelectedUser =
+        newMessage.senderID === selectedUser._id;
+      if (!isMessageSentFromSelectedUser) return;
+
       set({
-        message: [...get().messages, newMessage],
+        messages: [...get().messages, newMessage],
       });
     });
   },
 
-  // todo: optimize current functionality
+  unsubscribeFromMessages: () => {
+    const socket = useAuthStore.getState().socket;
+    socket.off("newMessage");
+  },
+
   setSelectedUser: (selectedUser) => set({ selectedUser }),
 }));

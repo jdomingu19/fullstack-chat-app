@@ -52,6 +52,10 @@ npm i nodemon -D
 npm i cors
 ```
 
+```bash
+node src/seeds/user.seed.js
+```
+
 ## Frontend
 
 ```bash
