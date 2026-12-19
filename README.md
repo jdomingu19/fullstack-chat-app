@@ -1,4 +1,4 @@
-# MERN Chat App 💬
+# MERN Full-Stack Chat App 💬
 
 A modern **full-stack real-time chat application** built with the MERN stack and Socket.io, featuring secure authentication, live messaging, and a clean, responsive interface.
 
